@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Lexend", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  
+  --color-kinetic-lime: #CCFF00;
+  --color-kinetic-dark: #0F0F00;
+  --color-kinetic-surface: #1B1B00;
+  --color-kinetic-surface-high: #282700;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+body {
+  @apply bg-kinetic-dark text-white font-body;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
